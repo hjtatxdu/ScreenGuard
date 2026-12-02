@@ -108,7 +108,7 @@ struct AlertCaption: View {
             let mid = (low + high) / 2
             let font = UIFont.systemFont(ofSize: mid, weight: .heavy)
             let rect = (text as NSString).boundingRect(
-                with: CGSize(width: .greatestFiniteMagnitude, height: .greatestFiniteMagnitude),
+                with: CGSize(width: CGFloat.greatestFiniteMagnitude, height: CGFloat.greatestFiniteMagnitude),
                 options: [.usesLineFragmentOrigin, .usesFontLeading],
                 attributes: [.font: font],
                 context: nil

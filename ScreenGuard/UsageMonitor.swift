@@ -164,7 +164,7 @@ final class UsageMonitor: ObservableObject {
         // 设备上锁 / 解锁：比 scenePhase 更准确地区分「熄屏」和「切换 App」
         center.addObserver(self,
                            selector: #selector(handleLock),
-                           name: UIApplication.protectedDataDidBecomeUnavailableNotification,
+                           name: UIApplication.protectedDataWillBecomeUnavailableNotification,
                            object: nil)
         center.addObserver(self,
                            selector: #selector(handleUnlock),
