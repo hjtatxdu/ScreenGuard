@@ -1,0 +1,19 @@
+name: Probe
+
+on:
+  workflow_dispatch:
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Hello from linux
+        run: uname -a
+
+  mac:
+    runs-on: macos-14
+    timeout-minutes: 20
+    steps:
+      - name: Hello from mac
+        run: xcodebuild -version
