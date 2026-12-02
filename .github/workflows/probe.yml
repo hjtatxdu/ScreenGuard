@@ -4,16 +4,18 @@ on:
   workflow_dispatch:
 
 jobs:
-  linux:
-    runs-on: ubuntu-latest
+  mac26:
+    runs-on: macos-26
     timeout-minutes: 10
     steps:
-      - name: Hello from linux
-        run: uname -a
-
-  mac:
-    runs-on: macos-latest
-    timeout-minutes: 20
+      - run: xcodebuild -version
+  mac26intel:
+    runs-on: macos-26-intel
+    timeout-minutes: 10
     steps:
-      - name: Hello from mac
-        run: xcodebuild -version
+      - run: xcodebuild -version
+  mac15intel:
+    runs-on: macos-15-intel
+    timeout-minutes: 10
+    steps:
+      - run: xcodebuild -version
